@@ -1,6 +1,6 @@
 Version : 3.0.2
 Title : New Update Available 
-Description : AdarshMPro Just Launched and update of this game /n you can update it by clicking button below /n Thank you !!! <a href="https://youtube.com/@adarshmpro-com?si=jk70GLgYnmsBd_fH">AdarshMPro :P</a>a
+Description : AdarshMPro Just Launched and update of this game /n you can update it by clicking button below /n Thank you !!! <a href="https://youtube.com/@adarshmpro-com?si=jk70GLgYnmsBd_fH"> Modded by AdarshMPro :P</a>
 Link : https://youtube.com/@adarshmpro-com?si=jk70GLgYnmsBd_fH
 Link_Text : Download Now
 Cancelable : true
