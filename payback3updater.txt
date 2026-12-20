@@ -1,6 +1,6 @@
-Version : 3.0.2
+Version : 3.0.4
 Title : New Update Available 
-Description : AdarshMPro Just Launched and update of this game /n you can update it by clicking button below /n Thank you !!! <a href="https://youtube.com/@adarshmpro-com?si=jk70GLgYnmsBd_fH"> Modded by AdarshMPro :P</a>
-Link : https://youtube.com/@adarshmpro-com?si=jk70GLgYnmsBd_fH
+Description : What's New? /n - Female Character Animation /n - Vehicle Spawner Fixed /n - Updated to 3.0.4 Update /n - Optimization /n - Known Bug Fixes
+Link : https://t.me/+DmwDnzlbxwA5NTg1
 Link_Text : Download Now
 Cancelable : true
